@@ -70,6 +70,17 @@ Desde el panel `F8` también se puede ajustar la velocidad del tiempo simulado (
 
 ---
 
+## Documentación adicional
+
+En este repositorio se incluye el **Manual de usuario** (`Manual_de_usuario_IHM.pdf`), donde se ofrece una explicación más detallada y guiada con capturas de pantalla sobre el uso de la aplicación:
+
+- Inicio de sesión y permisos según el rol (*Operario*, *Experto* e *Investigador/Estudiante*).
+- Navegación por la pantalla principal, resumen de invernaderos y detalle de sensores y actuadores.
+- Gestión paso a paso de alarmas, confirmaciones de órdenes manuales y recordatorios de vuelta a automático.
+- Uso de tendencias, exportación de datos a CSV, programación de riego y edición de límites.
+- Accesibilidad (modo de alto contraste y vista de oficina), panel del facilitador y solución a problemas frecuentes.
+---
+
 ## Autores
 
 - **Javier Baena Martín**
