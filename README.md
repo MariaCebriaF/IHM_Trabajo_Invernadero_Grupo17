@@ -19,7 +19,7 @@ Aplicación **Qt 6 (Qt Quick / QML + C++)** para la supervisión y el control de
 
 ---
 
-## Estructura del repositorio
+## Estructura del proyecto
 
 - `main.cpp` — Arranque de la aplicación, simulación inicial de 4 horas y registro de objetos en QML.
 - `prototipo_invernadero.pro` — Archivo de proyecto Qt 6.
