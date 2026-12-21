@@ -1,4 +1,4 @@
-# Supervisión de Invernaderos — Interfaz Humano-Máquina (IHM)
+# Supervisión de Invernaderos — Interfaces Humano Máquina (IHM)
 
 ---
 
